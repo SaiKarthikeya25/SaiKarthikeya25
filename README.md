@@ -73,11 +73,12 @@
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="./profile/stats.svg" width="49%" />
-  <img src="./profile/top-langs.svg" width="49%" />
+  <img src="https://raw.githubusercontent.com/SaiKarthikeya25/SaiKarthikeya25/main/profile/stats.svg" width="49%" />
+  <img src="https://raw.githubusercontent.com/SaiKarthikeya25/SaiKarthikeya25/main/profile/top-langs.svg" width="49%" />
 </p>
 
 <p align="center">
