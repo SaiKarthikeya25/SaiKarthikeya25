@@ -72,15 +72,18 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SaiKarthikeya25&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="./profile/stats.svg" width="49%" />
+  <img src="./profile/top-langs.svg" width="49%" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SaiKarthikeya25&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SaiKarthikeya25&theme=tokyonight&hide_border=true" width="70%" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SaiKarthikeya25&theme=tokyonight&hide_border=true)
-
----
 
 
 <h2>🐍 Contribution Snake</h2>
